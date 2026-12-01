@@ -1,0 +1,8 @@
+{
+  "path": "hardware/qcom/bootctrl",
+  "repository": "cloyuri_android_hardware_qcom_bootctrl",
+  "source_revision": "5c214ba0686b49eab71c22c3ad25563ab203b23d",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [],
+  "verified_upstream_test_keys": []
+}
